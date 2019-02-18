@@ -1,3 +1,6 @@
+## Chapter 2<br>
+**关于统计应用的最重要的Python包说明**<br>
+Jupyter, IPython, Python, numpy, pandas, matplotlib, scipy, statsmodels, seaborn
 IPython: 用于交互式工作。（4.1.2 ）<br>
 numpy: 用于向量和数组。（1.11.0 ）<br>
 scipy: 所有基础的科学算法，包括基础的统计学。（0.17.1）<br>
@@ -12,3 +15,4 @@ scikit-learn：用于机器学习。（0.17.1）<br>
 scikits.bootstrap：为scipy提供自助法置信区间算法。（0.3.2）<br>
 lifelines：在Python中进行生存分析。（0.9.1.0）<br>
 rpy：提供一个在Python中运行R函数的包装器。（2.7.4）<br>
+
